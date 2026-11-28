@@ -5,10 +5,11 @@
   "files": {
     ".skill-source-meta.json": "abcbe3f10fc741bc0169535506056f1836123af8af9a4a1afb8ef37c0b0ac941",
     "发布说明.md": "fd543d17141c0d837664a5899f3dcc92228a8a73bb4e74d6a24a603a8dea30d8",
+    "使用声明.md": "3c5ac40ca80313cdf4a7e6ed6d1c2194005fc4612f9a84b5a90518b69d099da7",
     "使用说明.md": "b0f20ccecbb0aae7b5a9cfe4eb270790560e7d14094f5bb31abf9f692b9cba21",
     "AGENTS.md": "1ed604fb3b38b7187d747380c94091bd84bf978c40e3f9e9f56ae572d19349b9",
     "agents/openai.yaml": "7bf79a85e3b9bd12ef59fdc0a30a2e36c37a3934145aa5d67cae33d9dfe3df2e",
-    "INSTALL.md": "1604b229d9967f45997e287aca867c5ac329123c2fcaa1abcb6bb1e95a58df14",
+    "INSTALL.md": "de0dc6d5ae6348b9338770357a9e76bd23563cbbd62c5a39764d0678c2aeb2ce",
     "LICENSE": "59e41ce76ca7a846a68f25622456193d8b1c47e6990a6142a767f70305c12dd3",
     "package.json": "1423be346dd572f9718494a77916d739b3fcb77b82d3e6ba49ac691be5aa1b09",
     "references/amazon-main-image-knowledge.md": "7395d62104b764b43e37314e6d1a819a43fd85a0ec05e60ea620cb565149c739",
