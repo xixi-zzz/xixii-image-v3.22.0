@@ -1,0 +1,6 @@
+interface:
+  display_name: "xixi的主图设计"
+  short_description: "上传产品图后普通聊天补资料、确认风格与输出数量，再策划方案、制作小样和高清图"
+  default_prompt: "使用xixi生图，根据我的产品图制作主图。按流程先确认风格，再回复 1 只做主图 1 张或 2 做六张全套，确认方案与小样后制作高清图。"
+policy:
+  allow_implicit_invocation: true

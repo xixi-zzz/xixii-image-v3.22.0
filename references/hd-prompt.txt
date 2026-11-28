@@ -1,0 +1,15 @@
+Generate one standalone square 1:1 image for panel {{PANEL}} on {{PLATFORM}}, at the highest native square resolution supported by the image tool.
+
+Attachment 1 is the approved design basis. Preserve its framing, composition, person and pose, camera, relative size, placement, occlusion, lighting, background, whitespace and typography. This panel: {{LAYOUT}}
+Visible product geometry: {{GEOMETRY}}
+Product identity: {{IDENTITY}}
+{{REFERENCES}}
+Use any additional product photos only for identity and existing visible details at the approved angle. Preserve the existing design and avoid importing their background, pose or styling.
+{{MAIN}}
+
+Exact visible marketing copy (language: {{LANGUAGE}}):
+{{COPY}}
+Keep every supplied character, number, unit and label in its existing hierarchy. Physical product markings follow the visible product evidence.
+
+{{USER_CHANGE}}
+Return one complete image in the same framing and orientation.

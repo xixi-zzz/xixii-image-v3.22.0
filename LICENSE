@@ -1,24 +1,13 @@
-BSD 2-Clause License
+Copyright (c) 2026 xixi. All rights reserved.
 
-Copyright (c) 2026, 梁忠航
+本软件及配套文档、脚本、模板和素材（以下合称“本作品”）版权归 xixi 所有。
 
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
+未经 xixi 事先书面许可，任何个人或组织不得以任何形式复制、修改、
+分发、再授权、公开发布、出售本作品或其任何衍生版本，亦不得将本作品
+用于商业用途或集成到第三方产品与服务中。
 
-1. Redistributions of source code must retain the above copyright notice, this
-   list of conditions and the following disclaimer.
+本作品按“原样”提供，不附带任何明示或默示的保证，包括但不限于对
+适销性、特定用途适用性和不侵权的保证。xixi 不对使用本作品产生的
+任何直接或间接损失承担责任。
 
-2. Redistributions in binary form must reproduce the above copyright notice,
-   this list of conditions and the following disclaimer in the documentation
-   and/or other materials provided with the distribution.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
-FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
-OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+授权申请：请在使用本作品的平台内联系作者 xixi。
