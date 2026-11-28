@@ -1,6 +1,6 @@
 # 上游读取、复用与替换记录
 
-历史来源：https://github.com/ninemouth/sellerpilot-product-image-industrial（仅历史来源说明，不是更新源，也不代表当前许可；现作者署名 xixi，旧账号 ninemouth）。开发时读取本机已安装版本，版权与使用条件以本包 LICENSE 为准。
+原项目链接：https://github.com/xixi-zzz/xixii-image-v3.22.0 （本包原始链接，作者 xixi）。开发时读取本机已安装版本，版权与使用条件以本包 LICENSE 为准。
 
 ## 实际执行链
 
